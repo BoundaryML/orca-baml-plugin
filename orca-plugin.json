@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "baml-syntax",
+  "name": "BAML",
+  "version": "0.1.0",
+  "description": "Syntax highlighting and language configuration for BAML (.baml) files.",
+  "author": {
+    "name": "BoundaryML",
+    "url": "https://www.boundaryml.com"
+  },
+  "repository": "https://github.com/BoundaryML/orca-baml-syntax",
+  "homepage": "https://www.boundaryml.com",
+  "license": "Apache-2.0",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "baml",
+        "title": "BAML",
+        "scopeName": "source.baml",
+        "path": "syntaxes/baml.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".baml"
+        ]
+      }
+    ]
+  }
+}
