@@ -22,50 +22,50 @@
   ],
   "autoClosingPairs": [
     {
-      "open": "{",
-      "close": "}"
+      "close": "}",
+      "open": "{"
     },
     {
-      "open": "[",
-      "close": "]"
+      "close": "]",
+      "open": "["
     },
     {
-      "open": "(",
-      "close": ")"
+      "close": ")",
+      "open": "("
     },
     {
-      "open": "\"",
-      "close": "\""
+      "close": "\"",
+      "open": "\""
     },
     {
-      "open": "'",
-      "close": "'"
+      "close": "'",
+      "open": "'"
     },
     {
-      "open": "{/*",
-      "close": "*/}"
+      "close": "*/}",
+      "open": "{/*"
     }
   ],
   "surroundingPairs": [
     {
-      "open": "{",
-      "close": "}"
+      "close": "}",
+      "open": "{"
     },
     {
-      "open": "[",
-      "close": "]"
+      "close": "]",
+      "open": "["
     },
     {
-      "open": "(",
-      "close": ")"
+      "close": ")",
+      "open": "("
     },
     {
-      "open": "\"",
-      "close": "\""
+      "close": "\"",
+      "open": "\""
     },
     {
-      "open": "'",
-      "close": "'"
+      "close": "'",
+      "open": "'"
     }
   ]
 }

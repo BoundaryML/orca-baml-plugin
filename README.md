@@ -7,10 +7,10 @@ TextMate syntax highlighting and editor configuration (comments, brackets, auto-
 Using the Orca CLI:
 
 ```sh
-orca plugin install BoundaryML/orca-baml-syntax
+orca plugin install BoundaryML/orca-baml-plugin
 ```
 
-Or in Orca: **Settings → Plugins → Install from GitHub** and enter `BoundaryML/orca-baml-syntax`.
+Or in Orca: **Settings → Plugins → Install from GitHub** and enter `BoundaryML/orca-baml-plugin`.
 
 Because this is a data-only syntax plugin (`execution: "data"`), it installs and enables without requiring code execution permissions.
 
